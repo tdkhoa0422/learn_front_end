@@ -3,6 +3,6 @@ function hello() {
 }
 
 function showtime() {
-  var now = new Date();
-  alert(now);
+  const now = new Date();
+  document.getElementById("time").textContent = now;
 }
